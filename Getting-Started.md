@@ -11,5 +11,16 @@ You will need to create 4 applications:
 
 The last three applications represent the 3 different client applications which all have different permissions to use the API [detailed instructions](Create-AAD-Applications-for-Clients)
 
+Once you are done, for each application you should have noted:
+
+* ClientId
+* ClientSecret
+* AppiIDUrl
+
+and for the clients you have assigned the correct permissions and 'granted' them.  Next you should [store your secrets in external files](Storing-your-secrets-in-external-files)
+ 
+
+
+
 
  
