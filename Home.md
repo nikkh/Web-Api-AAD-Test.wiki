@@ -6,5 +6,5 @@ This is an aspnet WebAPI project that has 5 controllers.  The only method implem
 ## WebApiClientConsoleApp
 This is a console application that is a client of the WebApiService.  This application can use up to 3 different AAD Applications, each of which have different permissions to the WebApiService.  The application retrieves the AAD ClientId and ClientSecret for each application in turn, and obtains a bearer token from AAD.  Since the applications have different permissions, this means that different roles are in the token.  When a request reaches the WebApiService then the behaviour is different based on which application the token was issued for.  Consequently the application reports what it is about to do, what the expected results are for the operation and what the actual result was. 
 
-IF you are interested to try it out see [running the sample](Running-the-sample)
+IF you are interested to try it out see [running the sample](Running-the-sample). I hope this helps with the set-up for application permissions.
 
