@@ -1,0 +1,14 @@
+Firstly, clone or download this repository, load the project in Visual Studio and ensure the project builds.  
+
+Then you will need to create your AAD Applications.  You can create an AAD [here](https://account.windowsazure.com/organization). If you have an AAD and you have permissions to register applications then great, otherwise you [you can learn everything you need to know](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-create-service-principal-portal).
+
+You will need to create 4 applications:
+
+1. ApiPermissionDemoService (which will represent the api) 
+1. ApiPermissionDemoClient1
+1. ApiPermissionDemoClient2
+1. ApiPermissionDemoClient3
+
+The last three applications represent the 3 different client applications which all have different permissions to use the API.
+
+ 
