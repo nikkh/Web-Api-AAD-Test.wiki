@@ -18,6 +18,9 @@ Once you are done, for each application you should have noted:
 * AppiIDUrl
 
 and for the clients you have assigned the correct permissions and 'granted' them.  Next you should [store your secrets in external files](Storing-your-secrets-in-external-files)
+
+That's it.  You can now run the sample and you should see the output with the expected results and actual results.  [see my results](nicks-results)
+
  
 
 
