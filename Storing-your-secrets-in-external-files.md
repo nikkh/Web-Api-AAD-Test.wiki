@@ -1,6 +1,6 @@
 To avoid publishing any of my secrets or other sensitive information about which AAD I used, I externalised these settings. You could use [key vault](https://azure.microsoft.com/en-us/services/key-vault/).
 
-# AppSettings for WebApiService
+### AppSettings for WebApiService
 The AppSettings are stored in web.config.  The secret information is referenced as a file in the AppSettings element, and will be merged with those in web.config at runtime:
 
 `<appSettings file="C:\Users\nhill\Dropbox\Settings Files\WebApiService.Settings.config">`
@@ -15,7 +15,7 @@ The settings you will need are:
 
   ` <add key="ida:Audience" value="https://="<your-tenant>.onmicrosoft.com/ApiPermissionDemoService" />`
 
-# AppSettings for WebApiClientConsoleApp
+### AppSettings for WebApiClientConsoleApp
 The AppSettings are stored in app.config. The secret information is referenced as a file in the AppSettings element, and will be merged with those in app.config at runtime:
 
 `<appSettings file="C:\Users\nhill\Dropbox\Settings Files\WebApiClientConsoleApp.Settings.config">`
