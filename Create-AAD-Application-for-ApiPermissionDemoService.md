@@ -41,3 +41,5 @@ In the above example we define 3 roles in the application:
 * All Services
 * Customers
 * Products
+
+[move on to defining the client applications](Running-the-sample)
