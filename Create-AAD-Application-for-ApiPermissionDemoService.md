@@ -16,4 +16,13 @@ Click on the newly created application - you should see a summary page of its pr
 
 ![Note the application id](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoService-noteAppId.jpg)
 
+## Generate a key for this application
+
+To the right of the screen click **Keys**.  Give the new key a name, specify a duration for it to be valid and press **Save**.  This will generate a new key.  Copy and save this key (you will never get the chance again).  This key will be used as the **ClientSecret** in your configuration files.
+
+![Generate key for application](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoService-generateKey.jpg)
+
+## Note the App Id Uri
+
+The AppId Uri is effectively a unique identifier for this application.  It will be used by client applications to specify the identity of the service (Api) that they want to use.  A unique value is generated when you create the application, but you can override it to something more meaningful.
 
