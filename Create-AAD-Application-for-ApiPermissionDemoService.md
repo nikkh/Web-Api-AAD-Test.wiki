@@ -1,6 +1,6 @@
 Logon to the [Azure portal](https://portal.azure.com)
 
-# Create a new Azure AD Application
+## Create a new Azure AD Application
 
 Select the Azure AD where you want to register your applications, and click **New application registration** at the top of the screen. 
 
@@ -29,3 +29,15 @@ The AppId Uri is effectively a unique identifier for this application.  It will 
 ![Note the App Id Uril](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoService-properties.jpg)
 
 Make a note of the App Id Uri for use in you configuration files.
+
+## Add your custom roles to the application manifest
+
+We have now defined an AAD application.  This application will act as an identity for API.  Later we will also define applications that will serve as identities for each of our clients.  We now need to define roles in our application which we can later authorise client applications to use.  This is done by editing the application manifest associated with the application:
+
+![Editing the application manifest](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoService-editmanifest.jpg)
+
+In the above example we define 3 roles in the application:
+
+* All Services
+* Customers
+* Products
