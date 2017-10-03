@@ -20,7 +20,7 @@ Click on the newly created application - you should see a summary page of its pr
 
 To the right of the screen click **Keys**.  Give the new key a name, specify a duration for it to be valid and press **Save**.  This will generate a new key.  Copy and save this key (you will never get the chance again).  This key will be used as the **ClientSecret** in your configuration files.
 
-![Generate key for application](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoService-generateKey.jpg)
+![Generate key for application](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoService-generateKey2.jpg)
 
 ## Note the App Id Uri
 
