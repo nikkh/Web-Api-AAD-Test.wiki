@@ -1,0 +1,19 @@
+Logon to the [Azure portal](https://portal.azure.com)
+
+# Create a new Azure AD Application
+
+Select the Azure AD where you want to register your applications, and click **New application registration** at the top of the screen. 
+
+![New Azure Active Directory Application](https://xekinadev.blob.core.windows.net/blogimages/New-AzureAD-Application.jpg)
+
+Enter _ApiPermissionDemoService_ as the Name, leave the Application type as _Web App / Api_ and set the Sign-on URL to _https://ApiPermissionDemoService_.  (The Sign-on URL will not be used since this is an Api).
+
+![Create the Azure Active Directory Application](https://xekinadev.blob.core.windows.net/blogimages/Create-AAD-ApiPermissionDemoService.jpg)
+
+## Note the Application Id
+
+Click on the newly created application - you should see a summary page of its properties and settings.  Note down the **Application Id** for the application.  This will be used as the **ClientId** in the web.config for the Api Service.
+
+![Note the application id](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoService-noteAppId.jpg)
+
+
