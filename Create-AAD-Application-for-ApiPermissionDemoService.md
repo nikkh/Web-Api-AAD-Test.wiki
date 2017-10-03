@@ -26,3 +26,4 @@ To the right of the screen click **Keys**.  Give the new key a name, specify a d
 
 The AppId Uri is effectively a unique identifier for this application.  It will be used by client applications to specify the identity of the service (Api) that they want to use.  A unique value is generated when you create the application, but you can override it to something more meaningful.
 
+![Note the App Id Uril](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoService-properties.jpg)
