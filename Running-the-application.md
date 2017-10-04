@@ -21,7 +21,7 @@ and for the clients you have assigned the correct permissions and 'granted' them
 
 That's it.  You can now run the sample and you should see the output with the expected results and actual results:
 
-![Sample Results](https://xekinadev.blob.core.windows.net/blogimages/Web-Api-AAD-Test-Results.jpg)
+![Sample Results](https://xekinadev.blob.core.windows.net/blogimages/Web-Api-AAD-Test-Results2.jpg)
 
 
 
