@@ -34,13 +34,13 @@ Next, select the permissions that the Client application should have to the Api 
 
 ![Select permissions for APIPermissionDemoClient1](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-RequiredPermissions-EnableAccess.jpg)
 
-
-
-### Updating your settings
+### Updating settings for WebApiClientConsoleApp
 
 `<add key="client1" value="<**Client Id for ApiPermissionDemoApp1**>,<ClientSecret for ApiPermissionDemoApp1>"/>`
 
-[More details can be found here](Storing-your-secrets-in-external-files).
+The above example for the is for the first client application.  You will need to add similar settings for the other client applications. [More details can be found here](Storing-your-secrets-in-external-files).  Note that the pattern of using a List<string> for Client Ids and Secrets is not standard, and is only used because our WebApiClientConsoleApp assumes the identity of 3 client applications in turn.
+
+
 
 
 
