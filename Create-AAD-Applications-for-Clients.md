@@ -8,11 +8,29 @@ Logon to the Azure portal.  Select the Azure AD where you want to register your 
 
 ![Create APIPermissionDemoClient1](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-Create.jpg)
 
+### Record Application Id
+
 Select your newly created application and look at the settings.  Make a note of the **Application Id**.  This will be used in your settings for the ClientConsoleApplication.
 
-![Create APIPermissionDemoClient1](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-Properties2.jpg)
+![View APIPermissionDemoClient1 settings](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-Properties2.jpg)
 
-`<add key="client1" value="<ClientId for ApiPermissionDemoApp1>,<ClientSecret for ApiPermissionDemoApp1>"/>`
+### Generate Key
+
+Next choose the **Keys** option.  Generate a new key.  Record the key for use in your settings for the ClientConsoleApplication.
+
+![Generate key for APIPermissionDemoClient1](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-GenerateKey.jpg)
+
+### Manage Required Permissions
+
+This is a key stage of the sample.  You now access the required permissions for your newly created application.  You are presented with a list of existing permissions (which will include permissions to AAD).  
+
+![Generate key for APIPermissionDemoClient1](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-RequiredPermissions.jpg)
+
+You can then add permissions to the ApiPermissionDemoService Api.
+
+### Updating your settings
+
+`<add key="client1" value="<**Client Id for ApiPermissionDemoApp1**>,<ClientSecret for ApiPermissionDemoApp1>"/>`
 
 [More details can be found here](Storing-your-secrets-in-external-files).
 
