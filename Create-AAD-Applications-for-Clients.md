@@ -34,7 +34,19 @@ Next, select the permissions that the Client application should have to the Api 
 
 ![Select permissions for APIPermissionDemoClient1](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-RequiredPermissions-EnableAccess.jpg)
 
-### Updating settings for WebApiClientConsoleApp
+## Create APIPermissionDemoClient2
+
+Repeat the process above for **APIPermissionDemoClient2**.  When assigning permissions assign to the role **Customers**
+
+![Select permissions for APIPermissionDemoClient2](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient2RequiredPermissions-Add.jpg)
+
+## Create APIPermissionDemoClient3
+
+![Select permissions for APIPermissionDemoClient3](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient3-RequiredPermissions-Add.jpg)
+
+Repeat the process above for **APIPermissionDemoClient3**.  When assigning permissions assign to the role **All Services**
+
+## Updating settings for WebApiClientConsoleApp
 
 `<add key="client1" value="<**Client Id for ApiPermissionDemoApp1**>,<ClientSecret for ApiPermissionDemoApp1>"/>`
 
