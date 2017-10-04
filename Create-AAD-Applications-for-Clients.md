@@ -26,7 +26,15 @@ This is a key stage of the sample.  You now access the required permissions for 
 
 ![Generate key for APIPermissionDemoClient1](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-RequiredPermissions.jpg)
 
-You can then add permissions to the ApiPermissionDemoService Api.
+You can then add permissions to the ApiPermissionDemoService Api. Click add and search for 'Api'.  _Api is not a special word, its just 3 characters from the name of the service._
+
+![Search for target Api](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-RequiredPermissions-Add.jpg)
+
+Next, select the permissions that the Client application should have to the Api we have developed.  You should see that the roles we defined in the application manifest for the service Api are now available to assign to your client application.  For the first client application select **Products**.
+
+![Select permissions for APIPermissionDemoClient1](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-RequiredPermissions-EnableAccess.jpg)
+
+
 
 ### Updating your settings
 
