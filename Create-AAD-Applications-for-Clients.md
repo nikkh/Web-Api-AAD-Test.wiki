@@ -4,3 +4,4 @@ Note the ClientConsoleApplication stores the identity for each of the client app
 
 ## Create APIPermissionDemoClient1
 
+![Create client applicaiton1](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-Create.jpg)
