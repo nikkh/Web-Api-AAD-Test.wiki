@@ -26,7 +26,7 @@ This is a key stage of the sample.  You now access the required permissions for 
 
 ![Generate key for APIPermissionDemoClient1](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-RequiredPermissions.jpg)
 
-You can then add permissions to the ApiPermissionDemoService Api. Click add and search for 'Api'.  _Api is not a special word, its just 3 characters from the name of the service._
+You can then add permissions to the ApiPermissionDemoService Api. Click add and search for 'Api'.  _Api is not a special word, its just 3 characters from the name of the service._ Select **ApiPermissionDemoService **
 
 ![Search for target Api](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-RequiredPermissions-Add.jpg)
 
