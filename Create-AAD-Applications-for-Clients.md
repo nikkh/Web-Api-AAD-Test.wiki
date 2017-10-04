@@ -38,7 +38,7 @@ Next, select the permissions that the Client application should have to the Api 
 
 Repeat the process above for **APIPermissionDemoClient2**.  When assigning permissions assign to the role **Customers**
 
-![Select permissions for APIPermissionDemoClient2](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient2RequiredPermissions-Add.jpg)
+![Select permissions for APIPermissionDemoClient2](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient2-RequiredPermissions-Add.jpg)
 
 ## Create APIPermissionDemoClient3
 
