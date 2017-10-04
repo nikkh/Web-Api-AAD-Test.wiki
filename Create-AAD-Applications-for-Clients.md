@@ -10,7 +10,7 @@ Logon to the Azure portal.  Select the Azure AD where you want to register your 
 
 Select your newly created application and look at the settings.  Make a note of the **Application Id**.  This will be used in your settings for the ClientConsoleApplication.
 
-![Create APIPermissionDemoClient1](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-Create.jpg)
+![Create APIPermissionDemoClient1](https://xekinadev.blob.core.windows.net/blogimages/ApiPermissionDemoClient1-Properties.jpg)
 
 `<add key="client1" value="<ClientId for ApiPermissionDemoApp1>,<ClientSecret for ApiPermissionDemoApp1>"/>`
 
