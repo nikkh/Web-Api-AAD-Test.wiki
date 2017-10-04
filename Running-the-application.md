@@ -4,7 +4,7 @@ Then you will need to create your AAD Applications.  You can create an AAD [here
 
 You will need to create 4 applications:
 
-1. ApiPermissionDemoService (which will represent the api) [detailed instructions](Create-AAD-Application-for-WebApiService)
+1. ApiPermissionDemoService (which will represent the api) [detailed instructions](Create-AAD-Application-for-ApiPermissionDemoService)
 1. ApiPermissionDemoClient1
 1. ApiPermissionDemoClient2
 1. ApiPermissionDemoClient3
